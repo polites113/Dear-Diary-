@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Dear Diary</title>
+    <meta charset="UTF-8">
+    <meta name="author" content="Chloe Ocampo">
+    <link rel="stylesheet" href="view.css">
+    <link rel="icon" type="image/x-icon" href="icon.webp">
+    </head>
+    <body>
+
+    <div class="top-bar">
+
+        <h1>My Diary Entries</h1>
+
+        <select id="sortOption">
+            <option value="newest">Newest First</option>
+            <option value="oldest">Oldest First</option>
+        </select>
+        <button type="button" onclick="goBack()">Back To Homepage</button>
+
+    </div>
+
+
+    <div id="entriesContainer"></div>
+
+
+    <div id="modal" class="modal">
+
+        <div class="modal-content">
+
+            <span id="closeBtn">&times;</span>
+
+            <h2 id="modalTitle"></h2>
+
+            <p id="modalDate"></p>
+
+            <div class="modal-text">
+                <p id="modalContent"></p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="view.js"></script>
+
+</body>
+</html>
+
+    

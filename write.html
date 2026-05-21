@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Dear Diary</title>
+    <meta charset="UTF-8">
+    <meta name="author" content="Chloe Ocampo">
+    <link rel="stylesheet" href="write.css">
+    <link rel="icon" type="image/x-icon" href="icon.webp">
+</head>
+
+<body>
+
+    <form name="entry">
+
+
+        <div class="info-box">
+
+            <label>Entry No:</label>
+            <input type="number" name="entryno" id="entryno" min="1">
+
+            <label>Entry Name:</label>
+            <input type="text" name="entryname" id="entryname">
+
+            <label>Date:</label>
+            <input type="date" name="entrydate" id="entrydate">
+
+
+            <div class="button-group">
+
+                <button type="button" id="save">
+                    Save Entry
+                </button>
+
+                <button type="button" id="delete">
+                    Delete Entry
+                </button>
+                <button type="button" onclick="openPopup()">
+                    View Entries
+                </button>
+
+                <button type="button" onclick="window.location.href='index.html'">
+
+                    Back to Homepage
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="text-box">
+
+            <textarea placeholder="Write your thoughts here..."></textarea>
+
+        </div>
+
+    </form>
+    <!-- PASSWORD POPUP -->
+    <div id="passwordPopup" class="popup">
+
+        <div class="popup-box">
+
+            <h2 id="popupTitle">Enter Password</h2>
+
+            <form id="passwordForm">
+
+                <input type="password" id="passwordInput" placeholder="Password" required>
+
+                <div class="popup-buttons">
+
+                    <button type="submit">
+                        Submit
+                    </button>
+
+                    <button type="button" onclick="closePopup()">
+                        Cancel
+                    </button>
+
+                </div>
+
+            </form>
+
+            <p id="popupMessage"></p>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
